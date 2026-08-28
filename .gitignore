@@ -1,0 +1,96 @@
+@"
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Node.js
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# React Native
+# ==============================
+.expo/
+.expo-shared/
+.metro/
+*.jks
+*.p8
+*.p12
+*.key
+android/.gradle/
+android/app/build/
+android/build/
+ios/Pods/
+ios/build/
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# AI / Model Files
+# ==============================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+models/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Database / Local Data
+# ==============================
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Docker
+# ==============================
+.docker/
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Build / Coverage
+# ==============================
+dist/
+build/
+coverage/
+.cache/
+"@ | Set-Content .gitignore
